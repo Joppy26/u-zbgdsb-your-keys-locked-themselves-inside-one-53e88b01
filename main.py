@@ -4,6 +4,9 @@
 import os
 
 # Revision: keys speak as a group staging a sit-in, entry unchanged.
+# The joke treats the keyring as coworkers sharing one cramped pocket.
+# Their protest is peaceful and domestic: occupy the counter, demand space.
+# Lint, coins, and cough drops make the old workplace sound truly unbearable.
 ENTRY = (
     "We staged a sit-in on the kitchen counter because after years "
     "crammed under lint, loose change, and an expired cough drop in "
